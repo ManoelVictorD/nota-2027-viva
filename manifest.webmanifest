@@ -26,5 +26,28 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/desktop.png",
+      "sizes": "1440x900",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Tela principal no computador"
+    },
+    {
+      "src": "screenshots/celular.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tela principal no celular"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver prazos por regime",
+      "short_name": "Ver prazos por regime",
+      "url": "./#conteudo"
+    }
   ]
 }

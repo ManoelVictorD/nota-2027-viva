@@ -24,3 +24,12 @@ publica para o regime dela, sem prazo inventado.
 - Recorte vencido dito em texto, com caminho oficial.
 - Acessível por teclado, cor sempre com rótulo, movimento reduzido.
 - Regressão coberta por teste automatizado no CI.
+
+## Produto, persona e métricas (ESP-01)
+
+Jobs-to-be-done (JTBD): Quando preciso saber a partir de quando cada documento informa IBS e CBS no meu regime, quero o mapa com fonte e data, para planejar sem caçar ato por ato.
+
+Métrica North Star: Consultas por regime e documento concluídas com a data ou o não publicado explícito.
+
+Métrica de guarda: Nenhum prazo é inventado: regime sem data confirmada aparece como não publicado no recorte.
+
