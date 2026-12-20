@@ -2,7 +2,8 @@
   "paths": [
     "index.html",
     "styles.css",
-    "src"
+    "src",
+    "observabilidade-ui.js"
   ],
   "maxBytes": 67917,
   "nota": "medido 20/12/2026 no nascimento: 65305 bytes (18 documentos x 3 regimes com fonte e data); budget = medido +4% (ratchet)"

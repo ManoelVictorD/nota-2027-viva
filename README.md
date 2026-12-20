@@ -91,3 +91,7 @@ Trivy, Scorecard, dependency-review, zizmor, axe, regressão visual em
   mantenedor. Não acesse.
 
 Licença MIT. Veja `LICENSE`.
+
+## Documentação
+
+[como a documentação se organiza](docs/DOCUMENTACAO.md), [performance e orçamento](docs/PERFORMANCE.md), [runbook de operação](docs/RUNBOOK.md), [release e verificação de atestação](docs/RELEASE.md) e [cartão do conjunto de dados](docs/DATASET-CARD.md).

@@ -3,6 +3,7 @@
   "devDependencies": {
     "@stryker-mutator/core": "^10.1.1",
     "axe-core": "4.10.3",
+    "knip": "6.57.0",
     "pixelmatch": "^8.0.0",
     "playwright-core": "^1.55.0",
     "pngjs": "^7.0.0",
@@ -27,7 +28,9 @@
     "lint": "node scripts/lint-real.mjs",
     "typecheck": "tsc --noEmit",
     "teclado-check": "node scripts/teclado-check.mjs",
-    "format-check": "node scripts/format-check.mjs"
+    "format-check": "node scripts/format-check.mjs",
+    "knip": "knip",
+    "links": "node scripts/verificar-links.mjs"
   },
   "type": "module",
   "version": "1.0.0",

@@ -58,6 +58,10 @@ jobs:
 
       - name: Typecheck (tsc checkJs)
         run: npm run typecheck
+      - name: Código morto e dependência sem uso (Knip)
+        run: npm run knip
+      - name: Links relativos da documentação
+        run: npm run links
 
       - name: Testes (node:test)
         run: npm run test:coverage

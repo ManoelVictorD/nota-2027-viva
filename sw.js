@@ -1,8 +1,8 @@
 // Service worker versionado (ESP-07): cache-first so do proprio
 // dominio, nunca API/nao-GET/cross-origin. Atualizacao: bump da versao.
-const CACHE = 'nota-2027-viva-v2';
+const CACHE = 'nota-2027-viva-v3';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest',
-  './icons/icon-192.png', './icons/icon-512.png', './frame-buster.js'];
+  './icons/icon-192.png', './icons/icon-512.png', './frame-buster.js', './observabilidade-ui.js'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
 });
