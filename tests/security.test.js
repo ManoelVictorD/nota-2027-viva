@@ -14,6 +14,8 @@ test("CSP via meta sem frame-ancestors (A39) e sem inline", () => {
   assert.ok(csp && !csp.includes("frame-ancestors"), "frame-ancestors na meta CSP gera mensagem no console");
   assert.ok(!/<script(?![^>]*src=)(?![^>]*type="application\/ld\+json")/.test(html), "script inline proibido (ld+json de schema.org e dado, nao executa)");
   assert.ok(!/style="/.test(html), "style inline proibido");
+  assert.match(html, /<script src="frame-buster\.js"><\/script>/, "frame-buster no head (ESP-12)");
+  assert.match(ler("frame-buster.js"), /window\.top !== window\.self/);
 });
 
 test("app sem innerHTML/eval/document.write (XSS)", () => {
