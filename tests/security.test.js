@@ -12,7 +12,7 @@ test("CSP via meta sem frame-ancestors (A39) e sem inline", () => {
   assert.match(html, /connect-src 'none'/);
   const csp = html.match(/Content-Security-Policy" content="([^"]+)"/)?.[1] ?? "";
   assert.ok(csp && !csp.includes("frame-ancestors"), "frame-ancestors na meta CSP gera mensagem no console");
-  assert.ok(!/<script(?![^>]*src=)/.test(html), "script inline proibido");
+  assert.ok(!/<script(?![^>]*src=)(?![^>]*type="application\/ld\+json")/.test(html), "script inline proibido (ld+json de schema.org e dado, nao executa)");
   assert.ok(!/style="/.test(html), "style inline proibido");
 });
 
