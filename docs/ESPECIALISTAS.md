@@ -136,3 +136,5 @@ só por superfície inexistente, conferido ao vivo nesta passada.
   runbook; tracing distribuído é N/A sem serviço próprio em rede e
   log estruturado vale onde há serviço, sem dado pessoal.
 - ESP-21 Dados, ML e IA Aplicada: aplicado: cartão do conjunto de dados em `docs/DATASET-CARD.md` com origem, cobertura e viés declarado, precisão medida por teste e deriva por frescor; sem modelo de ML, cartão de modelo é N/A por superfície inexistente. Avaliação humana amostral com rubrica e avaliador independente declarada no cartão.
+
+- ESP-20 Observabilidade e incidente, 2026-12-23: PASSA com `docs/RUNBOOK.md` reescrito em torno dos 18 documentos e dos três regimes, diagnóstico por ingestão e exportação de CSV; substitui o texto reprovado por similaridade na re-auditoria desta passada.
