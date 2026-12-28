@@ -17,6 +17,7 @@
   --fonte-titulo: Georgia, "Times New Roman", serif;
   --fonte-texto: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
   --fonte-numero: "Consolas", "SF Mono", monospace;
+  --alvo-toque: 44px;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -33,7 +34,7 @@ body {
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap;
 }
-.skip-link { min-height: 44px; display: inline-flex; align-items: center; }
+.skip-link { min-height: var(--alvo-toque); display: inline-flex; align-items: center; }
 a { color: var(--verde-escuro); }
 button, select, input, textarea { font: inherit; }
 button { cursor: pointer; }
