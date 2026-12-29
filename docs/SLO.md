@@ -16,3 +16,14 @@ janela longa de 24 h com janela curta de 1 h é incidente; 3 ou mais
 em 72 h com 6 h é correção priorizada; 1 ou mais em 30 dias com 72 h
 revisa o orçamento. Cálculo executável em `scripts/taxa-de-queima.mjs` e regra completa
 em `docs/RUNBOOK.md`.
+
+## Capacidade do painel estático (29/12/2026)
+
+São 18 documentos e os marcos do recorte servidos como página
+estática, com 0 processos residentes e 0 conexões para drenar. A
+demanda de leitura é absorvida pela hospedagem estática e pelo cache
+do navegador; não há cálculo por requisição nem fila. Margem de pico
+e perda de instância não têm instância onde incidir, e sem Kubernetes
+não há orçamento de interrupção de pods. O limite que importa é o
+frescor do recorte, com validade declarada. Revisar se o painel ganhar
+API, alerta ou conta.

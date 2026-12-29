@@ -24,3 +24,20 @@
   SECURITY.md; encarregado/DPO responde por esse canal.
 - IA Aplicada: quando houver modelo/IA, a interface declara uso,
   limites e revisão humana para decisão sobre pessoa.
+
+## Prazo do recorte público e impacto (29/12/2026)
+
+O painel publica prazos de documentos fiscais a partir de ato público,
+sem conta, sem consulta gravada e sem dado de quem lê. Retenção por
+finalidade: o recorte versionado fica enquanto for a fonte do prazo
+exibido, com data de coleta e validade declaradas no próprio painel;
+vencida a validade, o recorte é revisado ou substituído, não mantido
+como se estivesse fresco. Não há dado pessoal para eliminar nem cópia
+em servidor, e nenhuma hipótese do artigo 16 sustenta guarda de dado
+de pessoa. Impacto, artigos 5, XVII, e 38: o risco seria induzir
+decisão fiscal com prazo errado ou inventado, mitigado por fonte e
+data em cada prazo e por mostrar não publicado no recorte quando não
+há data confirmada. Sem tratamento de dado pessoal, não há operação
+de alto risco nem relatório a produzir; entrar conta, alerta por
+empresa ou dado de contribuinte muda esta conclusão e exige análise
+nova antes.

@@ -150,3 +150,18 @@ A varredura profunda semanal dos especialistas de 28/12/2026 achou dois links de
 ## ESP-01 Produto, passada de 29/12/2026
 
 Base relida no remoto antes da edição: `8dd2a875e9b3` (`8dd2a875e9b3dec82f3fc442b8c8a371adf4e34d`). Aplicado em `docs/PRODUTO.md`, preservando tudo o que existia: teste de porta falsa com funcionalidade candidata específica deste produto, ponto de entrada honesto, hipótese e limiar de decisão definidos antes da exposição, registro do resultado declarado como não executado até a janela rodar e retirada da porta ao fim da janela; e sensibilidade de preço de Van Westendorp com conceito precificado e unidade de cobrança declarados antes da coleta, perfil e amostra alvo como estimativa, as quatro perguntas abertas, critério para resposta inválida fora das curvas, curvas acumuladas e faixa aceitável entre o ponto de barateza marginal e o ponto de encarecimento marginal, com ponto de indiferença e ponto ótimo somente como referência de percepção e decisão cruzada com custo, margem e teste real de compra. Nenhum número, demanda, amostra ou preço inventado como fato; estimativa declarada como estimativa e coleta não executada registrada como tal. Vereditos existentes das demais disciplinas preservados sem alteração.
+
+## Passada de 29/12/2026, ESP-08 a ESP-14, base `044fce97cfafb4edcba3cbac67ff1f78e8740a64`
+
+Painel dos 18 documentos do Ato Conjunto RFB e CGIBS nº 12/2026, com
+prazo por regime e fonte em cada data.
+
+| Disciplina | Veredito | Evidência desta passada |
+| --- | --- | --- |
+| ESP-08 desktop | N/A | Sem Electron nem aplicativo de desktop; recurso experimental, Blink e preload não têm superfície. |
+| ESP-09 IoT | N/A | Sem firmware e sem dispositivo. |
+| ESP-10 cloud e SRE | N/A | Página estática com 0 processos residentes; decisão com números em docs/SLO.md e, sem Kubernetes, sem PodDisruptionBudget. |
+| ESP-11 ofensiva | N/A | Sem servidor HTTP, sem parâmetro de consulta, corpo ou cookie lido e sem limite de uso único disputado; filtro e busca rodam sobre o recorte já carregado. |
+| ESP-12 defensiva e AppSec | PASSA | SSDF PS.2: SBOM SPDX atestado na release por tag, conferível com `gh attestation verify sbom.spdx.json --repo ManoelVictorD/nota-2027-viva`. Duas contas e objeto alheio são N/A, porque não há contas nem objetos guardados. |
+| ESP-13 privacidade e LGPD | PASSA | Prazo e validade do recorte público, ausência de dado pessoal e análise de impacto no PRIVACY.md, artigos 15, 16, 5 XVII e 38. |
+| ESP-14 QA | PASSA | tests/esp08-14-2026-12-29.test.js cobre o caso de uso do contador nos fluxos principal, alternativo e de exceção sem data inventada, e adivinha erro em data quebrada, sigla inexistente e fronteiras da contagem. |
