@@ -5,3 +5,6 @@ dist/
 *.log
 reports/
 .stryker-tmp/
+.env
+.env.*
+!.env.example

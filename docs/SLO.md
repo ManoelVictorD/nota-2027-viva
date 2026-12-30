@@ -27,3 +27,12 @@ e perda de instância não têm instância onde incidir, e sem Kubernetes
 não há orçamento de interrupção de pods. O limite que importa é o
 frescor do recorte, com validade declarada. Revisar se o painel ganhar
 API, alerta ou conta.
+
+## Quando chamar uma pessoa (ESP-20, 2026-12-30)
+
+Vale chamar quando a data de IBS e CBS de algum regime estiver
+trocada no painel publicado, empresas estiverem planejando a virada
+com base nela e quem recebe puder corrigir o recorte e republicar no
+mesmo dia. Pressa, conserto possivel e leitura errada a vista, os
+tres juntos. Fonte oficial ainda sem novidade, com o painel declarando
+a validade do recorte, nao e chamado: e espera registrada.

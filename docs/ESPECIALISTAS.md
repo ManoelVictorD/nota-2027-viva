@@ -165,3 +165,19 @@ prazo por regime e fonte em cada data.
 | ESP-12 defensiva e AppSec | PASSA | SSDF PS.2: SBOM SPDX atestado na release por tag, conferível com `gh attestation verify sbom.spdx.json --repo ManoelVictorD/nota-2027-viva`. Duas contas e objeto alheio são N/A, porque não há contas nem objetos guardados. |
 | ESP-13 privacidade e LGPD | PASSA | Prazo e validade do recorte público, ausência de dado pessoal e análise de impacto no PRIVACY.md, artigos 15, 16, 5 XVII e 38. |
 | ESP-14 QA | PASSA | tests/esp08-14-2026-12-29.test.js cobre o caso de uso do contador nos fluxos principal, alternativo e de exceção sem data inventada, e adivinha erro em data quebrada, sigla inexistente e fronteiras da contagem. |
+
+## ESP-15 a ESP-21 (2026-12-30)
+
+Painel dos documentos fiscais desenhado sem raster de conteudo: a
+varredura de img, picture, fundo raster e new Image nao achou imagem
+da pagina, ESP-15 N/A nomeado, icone de manifesto nao conta. Titulo
+unico ja descreve os 18 documentos e a data por regime, e filtrar
+marco nao cria vista nova (ESP-16). O registro do service worker e o
+except do check-links ganharam justificativa escrita, sem captura
+vazia (ESP-17). Nasceu .env.example com navegador de verificacao e
+sinal de CI, nenhum valor real, e o .gitignore passou a proteger
+.env e variantes com excecao do exemplo (ESP-18). ESP-19 ja estava
+certo, revisao so em pull_request bloqueando severidade alta com
+action por SHA completo. ESP-20 esta no SLO, sobre data de regime
+publicada trocada. ESP-21 N/A: busca sem treino, inferencia ou
+modelo, o painel le recorte versionado com fonte.
